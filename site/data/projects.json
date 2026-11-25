@@ -1,71 +1,39 @@
 [
   {
-    "slug": "3d-scanner",
-    "title": "Camera-Based 3D Scanner",
-    "summary": "Reworking a FlashForge Creator Pro for focus-variation scanning, with evolving camera-mount CAD, OpenCV and guarded motion control.",
-    "category": "Mechanical Engineering / Software",
+    "slug": "roadlight",
+    "title": "Roadlight — Custom Navigation System",
+    "summary": "A Raspberry Pi navigation prototype with three rotary controls, offline-first maps and a planned LoRa convoy and handheld GPS tracking extension.",
+    "category": "Embedded Systems / Software",
     "status": "In development",
     "tags": [
-      "CAD",
-      "Python",
-      "OpenCV",
-      "Klipper"
+      "Raspberry Pi",
+      "Linux",
+      "GPS",
+      "UI/UX",
+      "LoRa"
     ],
     "published": true,
-    "cover": "assets/3d-scanner/mount-current-perspective.png",
-    "cover_alt": "Current camera mounting design for the 3D scanner, shown in perspective CAD.",
-    "page": "projects/3d-scanner.html",
+    "cover": "assets/roadlight/system-overview.svg",
+    "cover_alt": "Illustrative system diagram of Roadlight and its planned portable LoRa tracker",
+    "page": "projects/roadlight.html",
     "repository_private": true
   },
   {
-    "slug": "cyberdeck",
-    "title": "Portable Cyberdeck PC",
-    "summary": "A desktop PC with an Intel Core i5-12400F, Radeon RX 5600 XT, 500 W power supply and integrated 24-inch monitor, built into a rugged case so it can be moved between locations.",
-    "category": "Hardware / Custom PC Build",
-    "status": "Built",
-    "tags": [
-      "Custom PC",
-      "Mechanical Design",
-      "Cyberdeck",
-      "Portable Workstation"
-    ],
-    "published": true,
-    "cover": "assets/cyberdeck/cover.webp",
-    "cover_alt": "Presentation-enhanced photograph of the portable cyberdeck computer and desk setup.",
-    "page": "projects/cyberdeck.html"
-  },
-  {
-    "slug": "rc-car",
-    "title": "Custom Two-Speed RC Car",
-    "summary": "A 1:20 mining-haul RC vehicle with two-speed dog clutch, four-wheel drive and servo dumping, tested with payloads up to 1.55 kg.",
+    "slug": "rc-vehicles",
+    "title": "Remote-Controlled Vehicles",
+    "summary": "Two tested mechanical prototypes: a two-speed four-wheel-drive mining-haul car and a tracked rover, with original engineering drawings and measured results.",
     "category": "Mechanical Engineering / Robotics",
-    "status": "Tested prototype",
+    "status": "Tested prototypes",
     "tags": [
+      "CAD",
       "3D Printing",
-      "Mechanical Design",
       "RC Vehicles",
-      "Gearing"
+      "Gearing",
+      "ESP32"
     ],
     "published": true,
     "cover": "assets/rc-car/cover.webp",
-    "cover_alt": "Side view of the custom RC car with blue wheels, white printed suspension arms, exposed gears and electronics.",
-    "page": "projects/rc-car.html"
-  },
-  {
-    "slug": "rc-tank",
-    "title": "Custom Tracked RC Tank",
-    "summary": "A 620 g tracked rover with 3D-printed links, suspended rollers, ESP32 control and a measured average course time of 11.30 s.",
-    "category": "Mechanical Engineering / Robotics",
-    "status": "Tested prototype",
-    "tags": [
-      "3D Printing",
-      "Tracked Drive",
-      "Suspension",
-      "Electronics"
-    ],
-    "published": true,
-    "cover": "assets/rc-tank/cover.webp",
-    "cover_alt": "Angled view of the custom tracked RC tank chassis, showing red printed treads, drive units and exposed electronics.",
-    "page": "projects/rc-tank.html"
+    "cover_alt": "Original side-view photograph of the custom mining-haul RC car; group page also includes the tracked rover.",
+    "page": "projects/rc-vehicles.html"
   }
 ]
